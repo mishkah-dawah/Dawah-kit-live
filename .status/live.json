@@ -1,16 +1,16 @@
 {
  "status": {
   "schema": "dawah-kit-status/1",
-  "updated": "2026-11-18",
+  "updated": "2026-11-28",
   "accounts": [],
   "latest": {
-   "version": "0.6.2",
-   "no": 22,
-   "file": "dawah-kit-0.6.2.bin",
-   "sha256": "37577bd46ae054bfdd6e4f9ede8cbbdf194f2bcd7cc2e7ea5d5b63fb9db596e9",
-   "size": 10480371,
+   "version": "0.6.3",
+   "no": 23,
+   "file": "dawah-kit-0.6.3.bin",
+   "sha256": "6c0fcc04f448e4ea7355120c7c03e0718486f4552b067d3540c775baf845ad75",
+   "size": 10492629,
    "how": "It is fetched by itself at the start of your next run."
   }
  },
- "sig": "zXFmIz5hcq0ICDUuA1u10DlGK9E7NyNKwTFkqVZhcdKGaT6W1NKqbJApcaoV83FKUYFRpwj0RXwSNRBY46azDQ=="
+ "sig": "HxEKnLCUIzHbHLw5MUoyw8Ify+E238YCKLj6muKp5DzpJHEqoBP6ayvUVb0unPHkWaCg6X51cjaU32+uhv/VCg=="
 }
